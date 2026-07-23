@@ -8,7 +8,7 @@
 
 This repository accompanies the manuscript
 
-> **"Title to be added after publication"**
+> **Cascading effects of supply-side decarbonisation in the EU energy system**
 
 and contains the complete Python workflow used throughout the study.
 
