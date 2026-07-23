@@ -1,4 +1,4 @@
-# EU policy energy analysis
+# EEnerPaths
 
 *A reproducible framework for analysing the environmental feasibility and energy-system viability of European energy transition pathways.*
 
