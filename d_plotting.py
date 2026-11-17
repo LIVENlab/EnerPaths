@@ -1,11 +1,3 @@
-"""Plotting utilities for the paper analysis.
-
-This module is a portable refactor of ``plots_remake.py``. It contains the
-plotting functions from that script, but it performs no file I/O at import time
-and contains no laptop-specific paths. Use :func:`run_paper_plots` to load the
-cleaned analysis tables and generate the complete figure set.
-"""
-
 from pathlib import Path
 import json
 import os
@@ -52,8 +44,7 @@ PALETTE = {
 
 CONV_MJ_TO_PJ = 1e9
 
-# These globals are populated by run_paper_plots(). They are retained because
-# the original plots_remake functions read the same shared dataframes and paths.
+# These globals are populated by run_paper_plots()
 PROJECT_ROOT: Path | None = None
 RESULTS_DIR: Path | None = None
 PLOTS_DIR: Path | None = None
@@ -696,7 +687,6 @@ def plot_ger_per_use():
         .reset_index()
     )
 
-    # Use pivot_table instead of pivot to avoid duplicate-index errors
     pivot = (
         grouped.pivot_table(
             index="Database",
@@ -1238,10 +1228,6 @@ def plot_difference_pes():
         figsize=(10, 8)
     )
 
-from matplotlib.ticker import FuncFormatter
-from matplotlib.patches import Patch
-
-
 from matplotlib.ticker import FuncFormatter, NullFormatter
 from matplotlib.patches import Patch
 
@@ -1511,7 +1497,6 @@ def plot_difference_pes_combined(filename="difference_PES_combined.png"):
             spine.set_visible(True)
             spine.set_linewidth(0.9)
 
-    # Tight panel spacing
     fig.subplots_adjust(
         left=0.08,
         right=0.98,
