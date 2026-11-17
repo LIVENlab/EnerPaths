@@ -71,7 +71,7 @@ The plotting notebooks reproduce every figure presented in the manuscript togeth
 The folder
 
 ```text
-results/raw_data/
+results/
 ```
 
 contains the datasets used to generate all figures reported in the manuscript.
@@ -91,7 +91,7 @@ The complete workflow consists of:
 5. Running the analyses.
 6. Producing the figures.
 
-Users generating their own scenarios can simply replace the contents of `results/raw_data/` with the newly generated outputs and rerun the plotting notebooks.
+Users generating their own scenarios can simply replace the contents of `results/` with the newly generated outputs and rerun the plotting notebooks.
 
 ---
 

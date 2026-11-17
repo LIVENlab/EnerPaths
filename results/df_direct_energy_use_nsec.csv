@@ -1,0 +1,281 @@
+Database,Sector,Activity,Heat (MJ),Electricity (kWh),Kerosene (kg),Diesel (kg),Heavy fuel oil (kg),Hydrogen (kg),Coal (total) (kg),Methane (total) (m3),Electricity (MJ),Kerosene (MJ),Diesel (MJ),Heavy fuel oil (MJ),Coal (non-energy) (MJ),Methane (non-energy) (MJ)
+baseline,households,space heating households,5593158887060.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,households,water heating households,1421815074090.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,households,space cooling households,0.0,16001058217.503,0.0,0.0,0.0,0.0,0.0,0.0,57603809583.0108,0.0,0.0,0.0,0.0,0.0
+baseline,households,lighting and appliances households,0.0,386692000000.0,0.0,0.0,0.0,0.0,0.0,0.0,1392091200000.0,0.0,0.0,0.0,0.0,0.0
+baseline,households,cooking households,624040771300.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,services,space heating service,2357256727000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,services,water heating service,194608486400.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,services,space cooling service,0.0,27343749992.0,0.0,0.0,0.0,0.0,0.0,0.0,98437499971.2,0.0,0.0,0.0,0.0,0.0
+baseline,services,lighting and appliances service,0.0,574219000000.0,0.0,0.0,0.0,0.0,0.0,0.0,2067188400000.0,0.0,0.0,0.0,0.0,0.0
+baseline,transport,air passengers domestic,0.0,0.0,3511542297.112377,0.0,0.0,0.0,0.0,0.0,0.0,150996318775.8322,0.0,0.0,0.0,0.0
+baseline,transport,air passengers intra-EU,0.0,0.0,16303107801.81244,0.0,0.0,0.0,0.0,0.0,0.0,701033635477.9349,0.0,0.0,0.0,0.0
+baseline,transport,air passengers extra-EU,0.0,0.0,17926123850.942997,0.0,0.0,0.0,0.0,0.0,0.0,770823325590.5488,0.0,0.0,0.0,0.0
+baseline,transport,tram and metro,0.0,6208351152.286634,0.0,0.0,0.0,0.0,0.0,0.0,22350064148.231884,0.0,0.0,0.0,0.0,0.0
+baseline,transport,high-speed rail,0.0,11138254998.207092,0.0,0.0,0.0,0.0,0.0,0.0,40097717993.54553,0.0,0.0,0.0,0.0,0.0
+baseline,transport,rail passengers diesel,0.0,0.0,0.0,296129371.5950855,0.0,0.0,0.0,0.0,0.0,0.0,12733562978.588676,0.0,0.0,0.0
+baseline,transport,rail passengers electric,0.0,16637673387.780432,0.0,0.0,0.0,0.0,0.0,0.0,59895624196.00955,0.0,0.0,0.0,0.0,0.0
+baseline,transport,motorcycle diesel,0.0,0.0,0.0,2741669327.905913,0.0,0.0,0.0,0.0,0.0,0.0,117891781099.95425,0.0,0.0,0.0
+baseline,transport,motorcycle electric,0.0,126831972.5413066,0.0,0.0,0.0,0.0,0.0,0.0,456595101.14870375,0.0,0.0,0.0,0.0,0.0
+baseline,transport,bus diesel,0.0,0.0,0.0,12616441704.577951,0.0,0.0,0.0,0.0,0.0,0.0,542506993296.8519,0.0,0.0,0.0
+baseline,transport,bus electric,0.0,2999338324.339986,0.0,0.0,0.0,0.0,0.0,0.0,10797617967.62395,0.0,0.0,0.0,0.0,0.0
+baseline,transport,car diesel,0.0,0.0,0.0,143347708415.5306,0.0,0.0,0.0,0.0,0.0,0.0,6163951461867.816,0.0,0.0,0.0
+baseline,transport,car electric,0.0,62448300034.31439,0.0,0.0,0.0,0.0,0.0,0.0,224813880123.53183,0.0,0.0,0.0,0.0,0.0
+baseline,transport,truck diesel >32t,0.0,0.0,0.0,7048665820.833296,0.0,0.0,0.0,0.0,0.0,0.0,303092630295.8317,0.0,0.0,0.0
+baseline,transport,truck diesel 16-32t,0.0,0.0,0.0,45709297199.51004,0.0,0.0,0.0,0.0,0.0,0.0,1965499779578.9316,0.0,0.0,0.0
+baseline,transport,truck diesel 7.5-16t,0.0,0.0,0.0,10372315688.587725,0.0,0.0,0.0,0.0,0.0,0.0,446009574609.27216,0.0,0.0,0.0
+baseline,transport,truck diesel 3.5-7.5t,0.0,0.0,0.0,7592284390.684217,0.0,0.0,0.0,0.0,0.0,0.0,326468228799.4213,0.0,0.0,0.0
+baseline,transport,truck electric,0.0,503163038.9727652,0.0,0.0,0.0,0.0,0.0,0.0,1811386940.3019547,0.0,0.0,0.0,0.0,0.0
+baseline,transport,rail freight diesel,0.0,0.0,0.0,787361673.1144488,0.0,0.0,0.0,0.0,0.0,0.0,33856551943.9213,0.0,0.0,0.0
+baseline,transport,rail freight electric,0.0,20040719589.50311,0.0,230054610.9449817,0.0,0.0,0.0,0.0,72146590522.2112,0.0,9892348270.634212,0.0,0.0,0.0
+baseline,transport,sea oil domestic coastal,0.0,0.0,0.0,0.0,502852207.57803,0.0,0.0,0.0,0.0,0.0,0.0,19359809991.754154,0.0,0.0
+baseline,transport,sea diesel domestic coastal,0.0,0.0,0.0,866980308.9089999,0.0,0.0,0.0,0.0,0.0,0.0,37280153283.087,0.0,0.0,0.0
+baseline,transport,sea diesel domestic inland,0.0,0.0,0.0,2303492395.308,0.0,0.0,0.0,0.0,0.0,0.0,99050172998.244,0.0,0.0,0.0
+baseline,transport,sea oil intra-EU,0.0,0.0,0.0,0.0,7876713980.6,0.0,0.0,0.0,0.0,0.0,0.0,303253488253.10004,0.0,0.0
+baseline,transport,sea diesel intra-EU,0.0,0.0,0.0,6430730881.68,0.0,0.0,0.0,0.0,0.0,0.0,276521427912.24,0.0,0.0,0.0
+baseline,transport,sea oil extra-EU,0.0,0.0,0.0,0.0,24223598050.8,0.0,0.0,0.0,0.0,0.0,0.0,932608524955.7999,0.0,0.0
+baseline,transport,sea diesel extra-EU,0.0,0.0,0.0,2334631763.4,0.0,0.0,0.0,0.0,0.0,0.0,100389165826.2,0.0,0.0,0.0
+baseline,transport,air freight domestic,0.0,0.0,56513598.31355512,0.0,0.0,0.0,0.0,0.0,0.0,2430084727.48287,0.0,0.0,0.0,0.0
+baseline,transport,air freight intra-EU,0.0,0.0,545451782.1480986,0.0,0.0,0.0,0.0,0.0,0.0,23454426632.36824,0.0,0.0,0.0,0.0
+baseline,transport,air freight extra-EU,0.0,0.0,3677628500.0,0.0,0.0,0.0,0.0,0.0,0.0,158138025500.0,0.0,0.0,0.0,0.0
+baseline,industry,steel BF/BOF,703661883911.0225,4046636187.839042,0.0,0.0,0.0,0.0,10444724121.650587,0.0,14567890276.220552,0.0,0.0,0.0,275740716811.5755,0.0
+baseline,industry,steel BF/BOF CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel EAF,15891374575.460966,650276420.8060415,0.0,0.0,0.0,0.0,1125356697.384268,0.0,2340995114.9017496,0.0,0.0,0.0,29709416810.944675,0.0
+baseline,industry,steel EW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel BF/BOF top-gas,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel BF/BOF top-gas CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel H2-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel NG-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel NG-DRI CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,steel imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,cement conventional,12070287558.957636,18395290962.28239,0.0,0.0,0.0,0.0,5146072462.342895,0.0,66223047464.216606,0.0,0.0,0.0,135856313005.8524,0.0
+baseline,industry,"cement dry feed rotary kiln, efficient",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,"cement dry feed rotary kiln, efficient, with on-site CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,"cement dry feed rotary kiln, efficient, with oxyfuel CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,"cement dry feed rotary kiln, efficient, with MEA CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,cement imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,methanol hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,methanol biomass,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,methanol natural gas,13859999656.677246,148000001.90734863,0.0,0.0,0.0,0.0,0.0,1303589701.6525269,532800006.8664551,0.0,0.0,0.0,0.0,46929229259.49097
+baseline,industry,methanol imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,ammonia hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,ammonia methane,123610024142.45604,2827680248.5227585,0.0,0.0,0.0,0.0,0.0,7574143650.008738,10179648894.68193,0.0,0.0,0.0,0.0,272669171400.31454
+baseline,industry,ammonia imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,others electricity,0.0,765000018524.006,0.0,0.0,0.0,0.0,0.0,0.0,2754000066686.4214,0.0,0.0,0.0,0.0,0.0
+baseline,industry,others methane non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2369999989.515636,0.0,0.0,0.0,0.0,0.0,85319999622.5629
+baseline,industry,others oil non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,others methane energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64899999712.89653,0.0,0.0,0.0,0.0,0.0,2336399989664.275
+baseline,industry,others oil energy,0.0,142709995.61995268,0.0,0.0,0.0,0.0,0.0,0.0,513755984.23182964,0.0,0.0,0.0,0.0,0.0
+baseline,industry,others coal energy,0.0,77760000.0,0.0,0.0,0.0,0.0,10812443805.900002,0.0,279936000.0,0.0,0.0,0.0,285448516475.76,0.0
+baseline,industry,others biomass energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,industry,others heat district,341668443336.88666,0.0,0.0,0.0,0.0,0.0,0.0,68331556663.11333,0.0,0.0,0.0,0.0,0.0,2459936039872.0796
+best_biomass,households,space heating households,5593158887060.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,households,water heating households,1421815074090.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,households,space cooling households,0.0,16001058217.503,0.0,0.0,0.0,0.0,0.0,0.0,57603809583.0108,0.0,0.0,0.0,0.0,0.0
+best_biomass,households,lighting and appliances households,0.0,386692000000.0,0.0,0.0,0.0,0.0,0.0,0.0,1392091200000.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,households,cooking households,624040771300.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,services,space heating service,2357256727000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,services,water heating service,194608486400.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,services,space cooling service,0.0,27343749992.0,0.0,0.0,0.0,0.0,0.0,0.0,98437499971.2,0.0,0.0,0.0,0.0,0.0
+best_biomass,services,lighting and appliances service,0.0,574219000000.0,0.0,0.0,0.0,0.0,0.0,0.0,2067188400000.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,air passengers domestic,0.0,0.0,3511542297.112377,0.0,0.0,0.0,0.0,0.0,0.0,150996318775.8322,0.0,0.0,0.0,0.0
+best_biomass,transport,air passengers intra-EU,0.0,0.0,16303107801.81244,0.0,0.0,0.0,0.0,0.0,0.0,701033635477.9349,0.0,0.0,0.0,0.0
+best_biomass,transport,air passengers extra-EU,0.0,0.0,17926123850.942997,0.0,0.0,0.0,0.0,0.0,0.0,770823325590.5488,0.0,0.0,0.0,0.0
+best_biomass,transport,tram and metro,0.0,6208351152.286634,0.0,0.0,0.0,0.0,0.0,0.0,22350064148.231884,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,high-speed rail,0.0,11138254998.207092,0.0,0.0,0.0,0.0,0.0,0.0,40097717993.54553,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,rail passengers diesel,0.0,0.0,0.0,296129371.5950855,0.0,0.0,0.0,0.0,0.0,0.0,12733562978.588676,0.0,0.0,0.0
+best_biomass,transport,rail passengers electric,0.0,16637673387.780432,0.0,0.0,0.0,0.0,0.0,0.0,59895624196.00955,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,motorcycle diesel,0.0,0.0,0.0,2741669327.905913,0.0,0.0,0.0,0.0,0.0,0.0,117891781099.95425,0.0,0.0,0.0
+best_biomass,transport,motorcycle electric,0.0,126831972.5413066,0.0,0.0,0.0,0.0,0.0,0.0,456595101.14870375,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,bus diesel,0.0,0.0,0.0,12616441704.577951,0.0,0.0,0.0,0.0,0.0,0.0,542506993296.8519,0.0,0.0,0.0
+best_biomass,transport,bus electric,0.0,2999338324.339986,0.0,0.0,0.0,0.0,0.0,0.0,10797617967.62395,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,car diesel,0.0,0.0,0.0,143347708415.5306,0.0,0.0,0.0,0.0,0.0,0.0,6163951461867.816,0.0,0.0,0.0
+best_biomass,transport,car electric,0.0,62448300034.31439,0.0,0.0,0.0,0.0,0.0,0.0,224813880123.53183,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,truck diesel >32t,0.0,0.0,0.0,7048665820.833296,0.0,0.0,0.0,0.0,0.0,0.0,303092630295.8317,0.0,0.0,0.0
+best_biomass,transport,truck diesel 16-32t,0.0,0.0,0.0,45709297199.51004,0.0,0.0,0.0,0.0,0.0,0.0,1965499779578.9316,0.0,0.0,0.0
+best_biomass,transport,truck diesel 7.5-16t,0.0,0.0,0.0,10372315688.587725,0.0,0.0,0.0,0.0,0.0,0.0,446009574609.27216,0.0,0.0,0.0
+best_biomass,transport,truck diesel 3.5-7.5t,0.0,0.0,0.0,7592284390.684217,0.0,0.0,0.0,0.0,0.0,0.0,326468228799.4213,0.0,0.0,0.0
+best_biomass,transport,truck electric,0.0,503163038.9727652,0.0,0.0,0.0,0.0,0.0,0.0,1811386940.3019547,0.0,0.0,0.0,0.0,0.0
+best_biomass,transport,rail freight diesel,0.0,0.0,0.0,787361673.1144488,0.0,0.0,0.0,0.0,0.0,0.0,33856551943.9213,0.0,0.0,0.0
+best_biomass,transport,rail freight electric,0.0,20040719589.50311,0.0,230054610.9449817,0.0,0.0,0.0,0.0,72146590522.2112,0.0,9892348270.634212,0.0,0.0,0.0
+best_biomass,transport,sea oil domestic coastal,0.0,0.0,0.0,0.0,502852207.57803,0.0,0.0,0.0,0.0,0.0,0.0,19359809991.754154,0.0,0.0
+best_biomass,transport,sea diesel domestic coastal,0.0,0.0,0.0,866980308.9089999,0.0,0.0,0.0,0.0,0.0,0.0,37280153283.087,0.0,0.0,0.0
+best_biomass,transport,sea diesel domestic inland,0.0,0.0,0.0,2303492395.308,0.0,0.0,0.0,0.0,0.0,0.0,99050172998.244,0.0,0.0,0.0
+best_biomass,transport,sea oil intra-EU,0.0,0.0,0.0,0.0,7876713980.6,0.0,0.0,0.0,0.0,0.0,0.0,303253488253.10004,0.0,0.0
+best_biomass,transport,sea diesel intra-EU,0.0,0.0,0.0,6430730881.68,0.0,0.0,0.0,0.0,0.0,0.0,276521427912.24,0.0,0.0,0.0
+best_biomass,transport,sea oil extra-EU,0.0,0.0,0.0,0.0,24223598050.8,0.0,0.0,0.0,0.0,0.0,0.0,932608524955.7999,0.0,0.0
+best_biomass,transport,sea diesel extra-EU,0.0,0.0,0.0,2334631763.4,0.0,0.0,0.0,0.0,0.0,0.0,100389165826.2,0.0,0.0,0.0
+best_biomass,transport,air freight domestic,0.0,0.0,56513598.31355512,0.0,0.0,0.0,0.0,0.0,0.0,2430084727.48287,0.0,0.0,0.0,0.0
+best_biomass,transport,air freight intra-EU,0.0,0.0,545451782.1480986,0.0,0.0,0.0,0.0,0.0,0.0,23454426632.36824,0.0,0.0,0.0,0.0
+best_biomass,transport,air freight extra-EU,0.0,0.0,3677628500.0,0.0,0.0,0.0,0.0,0.0,0.0,158138025500.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel BF/BOF,703661883911.0225,4046636187.839042,0.0,0.0,0.0,0.0,10444724121.650587,0.0,14567890276.220552,0.0,0.0,0.0,275740716811.5755,0.0
+best_biomass,industry,steel BF/BOF CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel EAF,15891374575.460966,650276420.8060415,0.0,0.0,0.0,0.0,1125356697.384268,0.0,2340995114.9017496,0.0,0.0,0.0,29709416810.944675,0.0
+best_biomass,industry,steel EW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel BF/BOF top-gas,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel BF/BOF top-gas CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel H2-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel NG-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel NG-DRI CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,steel imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,cement conventional,12070287558.957636,18395290962.28239,0.0,0.0,0.0,0.0,5146072462.342895,0.0,66223047464.216606,0.0,0.0,0.0,135856313005.8524,0.0
+best_biomass,industry,"cement dry feed rotary kiln, efficient",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,"cement dry feed rotary kiln, efficient, with on-site CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,"cement dry feed rotary kiln, efficient, with oxyfuel CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,"cement dry feed rotary kiln, efficient, with MEA CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,cement imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,methanol hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,methanol biomass,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,methanol natural gas,13859999656.677246,148000001.90734863,0.0,0.0,0.0,0.0,0.0,1303589701.6525269,532800006.8664551,0.0,0.0,0.0,0.0,46929229259.49097
+best_biomass,industry,methanol imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,ammonia hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,ammonia methane,123610024142.45604,2827680248.5227585,0.0,0.0,0.0,0.0,0.0,7574143650.008738,10179648894.68193,0.0,0.0,0.0,0.0,272669171400.31454
+best_biomass,industry,ammonia imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,others electricity,0.0,765000018524.006,0.0,0.0,0.0,0.0,0.0,0.0,2754000066686.4214,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,others methane non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2369999989.515636,0.0,0.0,0.0,0.0,0.0,85319999622.5629
+best_biomass,industry,others oil non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,others methane energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64899999712.89653,0.0,0.0,0.0,0.0,0.0,2336399989664.275
+best_biomass,industry,others oil energy,0.0,142709995.61995268,0.0,0.0,0.0,0.0,0.0,0.0,513755984.23182964,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,others coal energy,0.0,77760000.0,0.0,0.0,0.0,0.0,10812443805.900002,0.0,279936000.0,0.0,0.0,0.0,285448516475.76,0.0
+best_biomass,industry,others biomass energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_biomass,industry,others heat district,341668443336.88666,0.0,0.0,0.0,0.0,0.0,0.0,68331556663.11333,0.0,0.0,0.0,0.0,0.0,2459936039872.0796
+best_electricity,households,space heating households,5593158887060.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,households,water heating households,1421815074090.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,households,space cooling households,0.0,16001058217.503,0.0,0.0,0.0,0.0,0.0,0.0,57603809583.0108,0.0,0.0,0.0,0.0,0.0
+best_electricity,households,lighting and appliances households,0.0,386692000000.0,0.0,0.0,0.0,0.0,0.0,0.0,1392091200000.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,households,cooking households,624040771300.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,services,space heating service,2357256727000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,services,water heating service,194608486400.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,services,space cooling service,0.0,27343749992.0,0.0,0.0,0.0,0.0,0.0,0.0,98437499971.2,0.0,0.0,0.0,0.0,0.0
+best_electricity,services,lighting and appliances service,0.0,574219000000.0,0.0,0.0,0.0,0.0,0.0,0.0,2067188400000.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,air passengers domestic,0.0,0.0,3511542297.112377,0.0,0.0,0.0,0.0,0.0,0.0,150996318775.8322,0.0,0.0,0.0,0.0
+best_electricity,transport,air passengers intra-EU,0.0,0.0,16303107801.81244,0.0,0.0,0.0,0.0,0.0,0.0,701033635477.9349,0.0,0.0,0.0,0.0
+best_electricity,transport,air passengers extra-EU,0.0,0.0,17926123850.942997,0.0,0.0,0.0,0.0,0.0,0.0,770823325590.5488,0.0,0.0,0.0,0.0
+best_electricity,transport,tram and metro,0.0,6208351152.286634,0.0,0.0,0.0,0.0,0.0,0.0,22350064148.231884,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,high-speed rail,0.0,11138254998.207092,0.0,0.0,0.0,0.0,0.0,0.0,40097717993.54553,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,rail passengers diesel,0.0,0.0,0.0,296129371.5950855,0.0,0.0,0.0,0.0,0.0,0.0,12733562978.588676,0.0,0.0,0.0
+best_electricity,transport,rail passengers electric,0.0,16637673387.780432,0.0,0.0,0.0,0.0,0.0,0.0,59895624196.00955,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,motorcycle diesel,0.0,0.0,0.0,2741669327.905913,0.0,0.0,0.0,0.0,0.0,0.0,117891781099.95425,0.0,0.0,0.0
+best_electricity,transport,motorcycle electric,0.0,126831972.5413066,0.0,0.0,0.0,0.0,0.0,0.0,456595101.14870375,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,bus diesel,0.0,0.0,0.0,12616441704.577951,0.0,0.0,0.0,0.0,0.0,0.0,542506993296.8519,0.0,0.0,0.0
+best_electricity,transport,bus electric,0.0,2999338324.339986,0.0,0.0,0.0,0.0,0.0,0.0,10797617967.62395,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,car diesel,0.0,0.0,0.0,143347708415.5306,0.0,0.0,0.0,0.0,0.0,0.0,6163951461867.816,0.0,0.0,0.0
+best_electricity,transport,car electric,0.0,62448300034.31439,0.0,0.0,0.0,0.0,0.0,0.0,224813880123.53183,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,truck diesel >32t,0.0,0.0,0.0,7048665820.833296,0.0,0.0,0.0,0.0,0.0,0.0,303092630295.8317,0.0,0.0,0.0
+best_electricity,transport,truck diesel 16-32t,0.0,0.0,0.0,45709297199.51004,0.0,0.0,0.0,0.0,0.0,0.0,1965499779578.9316,0.0,0.0,0.0
+best_electricity,transport,truck diesel 7.5-16t,0.0,0.0,0.0,10372315688.587725,0.0,0.0,0.0,0.0,0.0,0.0,446009574609.27216,0.0,0.0,0.0
+best_electricity,transport,truck diesel 3.5-7.5t,0.0,0.0,0.0,7592284390.684217,0.0,0.0,0.0,0.0,0.0,0.0,326468228799.4213,0.0,0.0,0.0
+best_electricity,transport,truck electric,0.0,503163038.9727652,0.0,0.0,0.0,0.0,0.0,0.0,1811386940.3019547,0.0,0.0,0.0,0.0,0.0
+best_electricity,transport,rail freight diesel,0.0,0.0,0.0,787361673.1144488,0.0,0.0,0.0,0.0,0.0,0.0,33856551943.9213,0.0,0.0,0.0
+best_electricity,transport,rail freight electric,0.0,20040719589.50311,0.0,230054610.9449817,0.0,0.0,0.0,0.0,72146590522.2112,0.0,9892348270.634212,0.0,0.0,0.0
+best_electricity,transport,sea oil domestic coastal,0.0,0.0,0.0,0.0,502852207.57803,0.0,0.0,0.0,0.0,0.0,0.0,19359809991.754154,0.0,0.0
+best_electricity,transport,sea diesel domestic coastal,0.0,0.0,0.0,866980308.9089999,0.0,0.0,0.0,0.0,0.0,0.0,37280153283.087,0.0,0.0,0.0
+best_electricity,transport,sea diesel domestic inland,0.0,0.0,0.0,2303492395.308,0.0,0.0,0.0,0.0,0.0,0.0,99050172998.244,0.0,0.0,0.0
+best_electricity,transport,sea oil intra-EU,0.0,0.0,0.0,0.0,7876713980.6,0.0,0.0,0.0,0.0,0.0,0.0,303253488253.10004,0.0,0.0
+best_electricity,transport,sea diesel intra-EU,0.0,0.0,0.0,6430730881.68,0.0,0.0,0.0,0.0,0.0,0.0,276521427912.24,0.0,0.0,0.0
+best_electricity,transport,sea oil extra-EU,0.0,0.0,0.0,0.0,24223598050.8,0.0,0.0,0.0,0.0,0.0,0.0,932608524955.7999,0.0,0.0
+best_electricity,transport,sea diesel extra-EU,0.0,0.0,0.0,2334631763.4,0.0,0.0,0.0,0.0,0.0,0.0,100389165826.2,0.0,0.0,0.0
+best_electricity,transport,air freight domestic,0.0,0.0,56513598.31355512,0.0,0.0,0.0,0.0,0.0,0.0,2430084727.48287,0.0,0.0,0.0,0.0
+best_electricity,transport,air freight intra-EU,0.0,0.0,545451782.1480986,0.0,0.0,0.0,0.0,0.0,0.0,23454426632.36824,0.0,0.0,0.0,0.0
+best_electricity,transport,air freight extra-EU,0.0,0.0,3677628500.0,0.0,0.0,0.0,0.0,0.0,0.0,158138025500.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel BF/BOF,703661883911.0225,4046636187.839042,0.0,0.0,0.0,0.0,10444724121.650587,0.0,14567890276.220552,0.0,0.0,0.0,275740716811.5755,0.0
+best_electricity,industry,steel BF/BOF CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel EAF,15891374575.460966,650276420.8060415,0.0,0.0,0.0,0.0,1125356697.384268,0.0,2340995114.9017496,0.0,0.0,0.0,29709416810.944675,0.0
+best_electricity,industry,steel EW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel BF/BOF top-gas,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel BF/BOF top-gas CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel H2-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel NG-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel NG-DRI CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,steel imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,cement conventional,12070287558.957636,18395290962.28239,0.0,0.0,0.0,0.0,5146072462.342895,0.0,66223047464.216606,0.0,0.0,0.0,135856313005.8524,0.0
+best_electricity,industry,"cement dry feed rotary kiln, efficient",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,"cement dry feed rotary kiln, efficient, with on-site CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,"cement dry feed rotary kiln, efficient, with oxyfuel CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,"cement dry feed rotary kiln, efficient, with MEA CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,cement imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,methanol hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,methanol biomass,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,methanol natural gas,13859999656.677246,148000001.90734863,0.0,0.0,0.0,0.0,0.0,1303589701.6525269,532800006.8664551,0.0,0.0,0.0,0.0,46929229259.49097
+best_electricity,industry,methanol imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,ammonia hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,ammonia methane,123610024142.45604,2827680248.5227585,0.0,0.0,0.0,0.0,0.0,7574143650.008738,10179648894.68193,0.0,0.0,0.0,0.0,272669171400.31454
+best_electricity,industry,ammonia imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,others electricity,0.0,765000018524.006,0.0,0.0,0.0,0.0,0.0,0.0,2754000066686.4214,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,others methane non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2369999989.515636,0.0,0.0,0.0,0.0,0.0,85319999622.5629
+best_electricity,industry,others oil non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,others methane energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64899999712.89653,0.0,0.0,0.0,0.0,0.0,2336399989664.275
+best_electricity,industry,others oil energy,0.0,142709995.61995268,0.0,0.0,0.0,0.0,0.0,0.0,513755984.23182964,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,others coal energy,0.0,77760000.0,0.0,0.0,0.0,0.0,10812443805.900002,0.0,279936000.0,0.0,0.0,0.0,285448516475.76,0.0
+best_electricity,industry,others biomass energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+best_electricity,industry,others heat district,341668443336.88666,0.0,0.0,0.0,0.0,0.0,0.0,68331556663.11333,0.0,0.0,0.0,0.0,0.0,2459936039872.0796
+necp,households,space heating households,5593158887060.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,households,water heating households,1421815074090.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,households,space cooling households,0.0,16001058217.503,0.0,0.0,0.0,0.0,0.0,0.0,57603809583.0108,0.0,0.0,0.0,0.0,0.0
+necp,households,lighting and appliances households,0.0,386692000000.0,0.0,0.0,0.0,0.0,0.0,0.0,1392091200000.0,0.0,0.0,0.0,0.0,0.0
+necp,households,cooking households,624040771300.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,services,space heating service,2357256727000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,services,water heating service,194608486400.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,services,space cooling service,0.0,27343749992.0,0.0,0.0,0.0,0.0,0.0,0.0,98437499971.2,0.0,0.0,0.0,0.0,0.0
+necp,services,lighting and appliances service,0.0,574219000000.0,0.0,0.0,0.0,0.0,0.0,0.0,2067188400000.0,0.0,0.0,0.0,0.0,0.0
+necp,transport,air passengers domestic,0.0,0.0,3511542297.112377,0.0,0.0,0.0,0.0,0.0,0.0,150996318775.8322,0.0,0.0,0.0,0.0
+necp,transport,air passengers intra-EU,0.0,0.0,16303107801.81244,0.0,0.0,0.0,0.0,0.0,0.0,701033635477.9349,0.0,0.0,0.0,0.0
+necp,transport,air passengers extra-EU,0.0,0.0,17926123850.942997,0.0,0.0,0.0,0.0,0.0,0.0,770823325590.5488,0.0,0.0,0.0,0.0
+necp,transport,tram and metro,0.0,6208351152.286634,0.0,0.0,0.0,0.0,0.0,0.0,22350064148.231884,0.0,0.0,0.0,0.0,0.0
+necp,transport,high-speed rail,0.0,11138254998.207092,0.0,0.0,0.0,0.0,0.0,0.0,40097717993.54553,0.0,0.0,0.0,0.0,0.0
+necp,transport,rail passengers diesel,0.0,0.0,0.0,296129371.5950855,0.0,0.0,0.0,0.0,0.0,0.0,12733562978.588676,0.0,0.0,0.0
+necp,transport,rail passengers electric,0.0,16637673387.780432,0.0,0.0,0.0,0.0,0.0,0.0,59895624196.00955,0.0,0.0,0.0,0.0,0.0
+necp,transport,motorcycle diesel,0.0,0.0,0.0,2741669327.905913,0.0,0.0,0.0,0.0,0.0,0.0,117891781099.95425,0.0,0.0,0.0
+necp,transport,motorcycle electric,0.0,126831972.5413066,0.0,0.0,0.0,0.0,0.0,0.0,456595101.14870375,0.0,0.0,0.0,0.0,0.0
+necp,transport,bus diesel,0.0,0.0,0.0,12616441704.577951,0.0,0.0,0.0,0.0,0.0,0.0,542506993296.8519,0.0,0.0,0.0
+necp,transport,bus electric,0.0,2999338324.339986,0.0,0.0,0.0,0.0,0.0,0.0,10797617967.62395,0.0,0.0,0.0,0.0,0.0
+necp,transport,car diesel,0.0,0.0,0.0,143347708415.5306,0.0,0.0,0.0,0.0,0.0,0.0,6163951461867.816,0.0,0.0,0.0
+necp,transport,car electric,0.0,62448300034.31439,0.0,0.0,0.0,0.0,0.0,0.0,224813880123.53183,0.0,0.0,0.0,0.0,0.0
+necp,transport,truck diesel >32t,0.0,0.0,0.0,7048665820.833296,0.0,0.0,0.0,0.0,0.0,0.0,303092630295.8317,0.0,0.0,0.0
+necp,transport,truck diesel 16-32t,0.0,0.0,0.0,45709297199.51004,0.0,0.0,0.0,0.0,0.0,0.0,1965499779578.9316,0.0,0.0,0.0
+necp,transport,truck diesel 7.5-16t,0.0,0.0,0.0,10372315688.587725,0.0,0.0,0.0,0.0,0.0,0.0,446009574609.27216,0.0,0.0,0.0
+necp,transport,truck diesel 3.5-7.5t,0.0,0.0,0.0,7592284390.684217,0.0,0.0,0.0,0.0,0.0,0.0,326468228799.4213,0.0,0.0,0.0
+necp,transport,truck electric,0.0,503163038.9727652,0.0,0.0,0.0,0.0,0.0,0.0,1811386940.3019547,0.0,0.0,0.0,0.0,0.0
+necp,transport,rail freight diesel,0.0,0.0,0.0,787361673.1144488,0.0,0.0,0.0,0.0,0.0,0.0,33856551943.9213,0.0,0.0,0.0
+necp,transport,rail freight electric,0.0,20040719589.50311,0.0,230054610.9449817,0.0,0.0,0.0,0.0,72146590522.2112,0.0,9892348270.634212,0.0,0.0,0.0
+necp,transport,sea oil domestic coastal,0.0,0.0,0.0,0.0,502852207.57803,0.0,0.0,0.0,0.0,0.0,0.0,19359809991.754154,0.0,0.0
+necp,transport,sea diesel domestic coastal,0.0,0.0,0.0,866980308.9089999,0.0,0.0,0.0,0.0,0.0,0.0,37280153283.087,0.0,0.0,0.0
+necp,transport,sea diesel domestic inland,0.0,0.0,0.0,2303492395.308,0.0,0.0,0.0,0.0,0.0,0.0,99050172998.244,0.0,0.0,0.0
+necp,transport,sea oil intra-EU,0.0,0.0,0.0,0.0,7876713980.6,0.0,0.0,0.0,0.0,0.0,0.0,303253488253.10004,0.0,0.0
+necp,transport,sea diesel intra-EU,0.0,0.0,0.0,6430730881.68,0.0,0.0,0.0,0.0,0.0,0.0,276521427912.24,0.0,0.0,0.0
+necp,transport,sea oil extra-EU,0.0,0.0,0.0,0.0,24223598050.8,0.0,0.0,0.0,0.0,0.0,0.0,932608524955.7999,0.0,0.0
+necp,transport,sea diesel extra-EU,0.0,0.0,0.0,2334631763.4,0.0,0.0,0.0,0.0,0.0,0.0,100389165826.2,0.0,0.0,0.0
+necp,transport,air freight domestic,0.0,0.0,56513598.31355512,0.0,0.0,0.0,0.0,0.0,0.0,2430084727.48287,0.0,0.0,0.0,0.0
+necp,transport,air freight intra-EU,0.0,0.0,545451782.1480986,0.0,0.0,0.0,0.0,0.0,0.0,23454426632.36824,0.0,0.0,0.0,0.0
+necp,transport,air freight extra-EU,0.0,0.0,3677628500.0,0.0,0.0,0.0,0.0,0.0,0.0,158138025500.0,0.0,0.0,0.0,0.0
+necp,industry,steel BF/BOF,703661883911.0225,4046636187.839042,0.0,0.0,0.0,0.0,10444724121.650587,0.0,14567890276.220552,0.0,0.0,0.0,275740716811.5755,0.0
+necp,industry,steel BF/BOF CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel EAF,15891374575.460966,650276420.8060415,0.0,0.0,0.0,0.0,1125356697.384268,0.0,2340995114.9017496,0.0,0.0,0.0,29709416810.944675,0.0
+necp,industry,steel EW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel BF/BOF top-gas,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel BF/BOF top-gas CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel H2-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel NG-DRI,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel NG-DRI CCS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,steel imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,cement conventional,12070287558.957636,18395290962.28239,0.0,0.0,0.0,0.0,5146072462.342895,0.0,66223047464.216606,0.0,0.0,0.0,135856313005.8524,0.0
+necp,industry,"cement dry feed rotary kiln, efficient",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,"cement dry feed rotary kiln, efficient, with on-site CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,"cement dry feed rotary kiln, efficient, with oxyfuel CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,"cement dry feed rotary kiln, efficient, with MEA CCS",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,cement imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,methanol hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,methanol biomass,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,methanol natural gas,13859999656.677246,148000001.90734863,0.0,0.0,0.0,0.0,0.0,1303589701.6525269,532800006.8664551,0.0,0.0,0.0,0.0,46929229259.49097
+necp,industry,methanol imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,ammonia hydrogen,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,ammonia methane,123610024142.45604,2827680248.5227585,0.0,0.0,0.0,0.0,0.0,7574143650.008738,10179648894.68193,0.0,0.0,0.0,0.0,272669171400.31454
+necp,industry,ammonia imports,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,others electricity,0.0,765000018524.006,0.0,0.0,0.0,0.0,0.0,0.0,2754000066686.4214,0.0,0.0,0.0,0.0,0.0
+necp,industry,others methane non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2369999989.515636,0.0,0.0,0.0,0.0,0.0,85319999622.5629
+necp,industry,others oil non-energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,others methane energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64899999712.89653,0.0,0.0,0.0,0.0,0.0,2336399989664.275
+necp,industry,others oil energy,0.0,142709995.61995268,0.0,0.0,0.0,0.0,0.0,0.0,513755984.23182964,0.0,0.0,0.0,0.0,0.0
+necp,industry,others coal energy,0.0,77760000.0,0.0,0.0,0.0,0.0,10812443805.900002,0.0,279936000.0,0.0,0.0,0.0,285448516475.76,0.0
+necp,industry,others biomass energy,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+necp,industry,others heat district,341668443336.88666,0.0,0.0,0.0,0.0,0.0,0.0,68331556663.11333,0.0,0.0,0.0,0.0,0.0,2459936039872.0796
