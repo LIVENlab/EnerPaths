@@ -1,0 +1,1059 @@
+{
+    "households": {
+        "space heating households": {
+            "demand": {
+                "amount": 5593158887060.0,
+                "unit": "megajoules"
+            },
+            "lci": {
+                "name": "market for heat, for households space heating, baseline (new)",
+                "location": "RER",
+                "product": "heat, for households space heating, baseline (new)"
+            },
+            "carrier": "heat",
+            "use": "space",
+            "type": null,
+            "subtype": null
+        },
+        "water heating households": {
+            "demand": {
+                "amount": 1421815074090.0,
+                "unit": "megajoules"
+            },
+            "lci": {
+                "name": "market for heat, for households water heating, baseline (new)",
+                "location": "RER",
+                "product": "heat, for households water heating, baseline (new)"
+            },
+            "carrier": "heat",
+            "use": "water",
+            "type": null,
+            "subtype": null
+        },
+        "space cooling households": {
+            "demand": {
+                "amount": 16001058217.503,
+                "unit": "kilowatt hour"
+            },
+            "lci": {
+                "name": "market group for electricity, low voltage",
+                "location": "Europe without Switzerland",
+                "product": "electricity, low voltage"
+            },
+            "carrier": "electricity",
+            "use": "space",
+            "type": null,
+            "subtype": null
+        },
+        "lighting and appliances households": {
+            "demand": {
+                "amount": 386692000000.0,
+                "unit": "kilowatt hour"
+            },
+            "lci": {
+                "name": "market group for electricity, low voltage",
+                "location": "Europe without Switzerland",
+                "product": "electricity, low voltage"
+            },
+            "carrier": "electricity",
+            "use": "lighting",
+            "type": null,
+            "subtype": null
+        },
+        "cooking households": {
+            "demand": {
+                "amount": 624040771300,
+                "unit": "megajoules"
+            },
+            "lci": {
+                "name": "market for heat, for cooking (new)",
+                "location": "Europe without Switzerland",
+                "product": "heat, for cooking (new)"
+            },
+            "carrier": "heat",
+            "use": "cooking",
+            "type": null,
+            "subtype": null
+        }
+    },
+    "services": {"space heating service": {
+            "demand": {
+                "amount": 2357256727000,
+                "unit": "megajoules"
+            },
+            "lci": {
+                "name": "market for heat, for service space heating, baseline (new)",
+                "location": "RER",
+                "product": "heat, for service space heating, baseline (new)"
+            },
+            "carrier": "heat",
+            "use": "space",
+            "type": null,
+            "subtype": null
+        },
+        "water heating service": {
+            "demand": {
+                "amount": 194608486400,
+                "unit": "megajoules"
+            },
+            "lci": {
+                "name": "market for heat, for service water heating, baseline (new)",
+                "location": "RER",
+                "product": "heat, for service water heating, baseline (new)"
+            },
+            "carrier": "heat",
+            "use": "water",
+            "type": null,
+            "subtype": null
+        },
+        "space cooling service": {
+            "demand": {
+                "amount": 27343749992,
+                "unit": "kilowatt hour"
+            },
+            "lci": {
+                "name": "market group for electricity, low voltage",
+                "location": "Europe without Switzerland",
+                "product": "electricity, low voltage"
+            },
+            "carrier": "electricity",
+            "use": "space",
+            "type": null,
+            "subtype": null
+        },
+        "lighting and appliances service": {
+            "demand": {
+                "amount": 5.74219E+11,
+                "unit": "kilowatt hour"
+            },
+            "lci": {
+                "name": "market group for electricity, low voltage",
+                "location": "Europe without Switzerland",
+                "product": "electricity, low voltage"
+            },
+            "carrier": "electricity",
+            "use": "lighting",
+            "type": null,
+            "subtype": null
+        }
+    },
+    "transport": {
+        "air passengers domestic": {
+            "demand": {
+                "amount": 114163000000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger aircraft, short haul",
+                "location": "RER",
+                "product": "transport, passenger aircraft, short haul"
+            },
+            "type": "air",
+            "subtype": "domestic",
+            "use": "passenger",
+            "carrier": "kerosene"
+        },
+        "air passengers intra-EU": {
+            "demand": {
+                "amount": 616900000000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger aircraft, medium haul",
+                "location": "RER",
+                "product": "transport, passenger aircraft, medium haul"
+            },
+            "type": "air",
+            "subtype": "intra-EU",
+            "use": "passenger",
+            "carrier": "kerosene"
+        },
+        "air passengers extra-EU": {
+            "demand": {
+                "amount": 670966000000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger aircraft, long haul",
+                "location": "RER",
+                "product": "transport, passenger aircraft, long haul"
+            },
+            "type": "air",
+            "subtype": "extra-EU",
+            "use": "passenger",
+            "carrier": "kerosene"
+        },
+        "tram and metro": {
+            "demand": {
+                "amount": 69154563194,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, tram",
+                "location": "CH",
+                "product": "transport, tram"
+            },
+            "type": "rail",
+            "subtype": null,
+            "use": "passenger",
+            "carrier": "electricity"
+        },
+        "high-speed rail": {
+            "demand": {
+                "amount": 131188000000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger train, high-speed",
+                "location": "RER",
+                "product": "transport, passenger train"
+            },
+            "type": "rail",
+            "subtype": null,
+            "use": "passenger",
+            "carrier": "electricity"
+        },
+        "rail passengers diesel": {
+            "demand": {
+                "amount": 16263001840,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger train, diesel",
+                "location": "RER",
+                "product": "transport, passenger train"
+            },
+            "type": "rail",
+            "subtype": null,
+            "use": "passenger",
+            "carrier": "diesel"
+        },
+        "rail passengers electric": {
+            "demand": {
+                "amount": 2.54787028826E+11,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger train, electricity",
+                "location": "RER",
+                "product": "transport, passenger train"
+            },
+            "type": "rail",
+            "subtype": null,
+            "use": "passenger",
+            "carrier": "electricity"
+        },
+        "motorcycle diesel": {
+            "demand": {
+                "amount": 1.07379E+11,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, Scooter, gasoline, 4-11kW, EURO-3",
+                "location": "RER",
+                "product": "transport, Scooter, gasoline, 4-11kW, EURO-3"
+            },
+            "type": "road",
+            "subtype": "motorcycle",
+            "use": "passenger",
+            "carrier": "diesel"
+        },
+        "motorcycle electric": {
+            "demand": {
+                "amount": 2191413180.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, Scooter, battery electric, 4-11kW",
+                "location": "RER",
+                "product": "transport, Scooter, battery electric, 4-11kW"
+            },
+            "type": "road",
+            "subtype": "motorcycle",
+            "use": "passenger",
+            "carrier": "electricity"
+        },
+        "bus diesel": {
+            "demand": {
+                "amount": 391993400000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger bus, diesel, 13m single deck urban bus, EURO-III",
+                "location": "RER",
+                "product": "transport, passenger bus, EURO-III"
+            },
+            "type": "road",
+            "subtype": "bus",
+            "use": "passenger",
+            "carrier": "diesel"
+        },
+        "bus electric": {
+            "demand": {
+                "amount": 14217380000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger bus, battery electric - overnight charging, 13m single deck urban bus",
+                "location": "RER",
+                "product": "transport, passenger bus"
+            },
+            "type": "road",
+            "subtype": "bus",
+            "use": "passenger",
+            "carrier": "electricity"
+        },
+        "car diesel": {
+            "demand": {
+                "amount": 2495262000000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger car, medium size, diesel, EURO 4",
+                "location": "RER",
+                "product": "transport, passenger car, medium size, diesel, EURO 4"
+            },
+            "type": "road",
+            "subtype": "car",
+            "use": "passenger",
+            "carrier": "diesel"
+        },
+        "car electric": {
+            "demand": {
+                "amount": 237774200000.0,
+                "unit": "person kilometer"
+            },
+            "lci": {
+                "name": "transport, passenger car, battery electric, Medium SUV",
+                "location": "RER",
+                "product": "transport, passenger car"
+            },
+            "type": "road",
+            "subtype": "car",
+            "use": "passenger",
+            "carrier": "electricity"
+        },
+        "truck diesel >32t": {
+            "demand": {
+                "amount": 3.59718E+11,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, lorry >32 metric ton, EURO3",
+                "location": "RER",
+                "product": "transport, freight, lorry >32 metric ton, EURO3"
+            },
+            "type": "road",
+            "subtype": "truck",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "truck diesel 16-32t": {
+            "demand": {
+                "amount": 1.20767E+12,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, lorry 16-32 metric ton, EURO3",
+                "location": "RER",
+                "product": "transport, freight, lorry 16-32 metric ton, EURO3"
+            },
+            "type": "road",
+            "subtype": "truck",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "truck diesel 7.5-16t": {
+            "demand": {
+                "amount": 2.15751E+11,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, lorry 7.5-16 metric ton, EURO3",
+                "location": "RER",
+                "product": "transport, freight, lorry 7.5-16 metric ton, EURO3"
+            },
+            "type": "road",
+            "subtype": "truck",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "truck diesel 3.5-7.5t": {
+            "demand": {
+                "amount": 68294500000,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, lorry 3.5-7.5 metric ton, EURO3",
+                "location": "RER",
+                "product": "transport, freight, lorry 3.5-7.5 metric ton, EURO3"
+            },
+            "type": "road",
+            "subtype": "truck",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "truck electric": {
+            "demand": {
+                "amount": 5598900000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, lorry, battery electric, 40 metric ton",
+                "location": "RER",
+                "product": "transport, freight, lorry"
+            },
+            "type": "road",
+            "subtype": "truck",
+            "use": "freight",
+            "carrier": "electricity"
+        },
+        "rail freight diesel": {
+            "demand": {
+                "amount": 73585200000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight train, diesel",
+                "location": "Europe without Switzerland",
+                "product": "transport, freight train"
+            },
+            "type": "rail",
+            "subtype": null,
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "rail freight electric": {
+            "demand": {
+                "amount": 339814800000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight train, electric",
+                "location": "Europe without Switzerland",
+                "product": "transport, freight train"
+            },
+            "type": "rail",
+            "subtype": null,
+            "use": "freight",
+            "carrier": "electricity"
+        },
+        "sea oil domestic coastal": {
+            "demand": {
+                "amount": 35851500000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, coastal (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "domestic",
+            "use": "freight",
+            "carrier": "fuel oil"
+        },
+        "sea diesel domestic coastal": {
+            "demand": {
+                "amount": 43818500000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, powered with diesel, coastal (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "domestic",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "sea diesel domestic inland": {
+            "demand": {
+                "amount": 116422000000,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, powered with diesel, coastal (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "domestic",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "sea oil intra-EU": {
+            "demand": {
+                "amount": 627626612000,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, intra-EU (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "intra-EU",
+            "use": "freight",
+            "carrier": "fuel oil"
+        },
+        "sea diesel intra-EU": {
+            "demand": {
+                "amount": 381419388000,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, powered with diesel, intra-EU (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "intra-EU",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "sea oil extra-EU": {
+            "demand": {
+                "amount": 6374631066000,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, extra-EU (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "extra-EU",
+            "use": "freight",
+            "carrier": "fuel oil"
+        },
+        "sea diesel extra-EU": {
+            "demand": {
+                "amount": 457770934000,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, sea, container ship, powered with diesel, extra-EU (new)",
+                "location": "RER",
+                "product": "transport, freight, sea, container ship"
+            },
+            "type": "sea",
+            "subtype": "extra-EU",
+            "use": "freight",
+            "carrier": "diesel"
+        },
+        "air freight domestic": {
+            "demand": {
+                "amount": 208000000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, aircraft, dedicated freight, short haul",
+                "location": "RER",
+                "product": "transport, freight, aircraft, short haul"
+            },
+            "type": "air",
+            "subtype": "domestic",
+            "use": "freight",
+            "carrier": "kerosene"
+        },
+        "air freight intra-EU": {
+            "demand": {
+                "amount": 2342000000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, aircraft, dedicated freight, medium haul",
+                "location": "RER",
+                "product": "transport, freight, aircraft, medium haul"
+            },
+            "type": "air",
+            "subtype": "intra-EU",
+            "use": "freight",
+            "carrier": "kerosene"
+        },
+        "air freight extra-EU": {
+            "demand": {
+                "amount": 40105000000.0,
+                "unit": "ton kilometer"
+            },
+            "lci": {
+                "name": "transport, freight, aircraft, dedicated freight, long haul (new)",
+                "location": "RER",
+                "product": "transport, freight, aircraft, long haul"
+            },
+            "type": "air",
+            "subtype": "extra-EU",
+            "use": "freight",
+            "carrier": "kerosene"
+        }
+    },
+    "industry": {
+        "steel BF/BOF": {
+            "demand": {
+                "amount": 71800000000.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, converter, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel BF/BOF CCS": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, blast furnace-basic oxygen furnace, with carbon capture and storage, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel EAF": {
+            "demand": {
+                "amount": 57800000000.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, electric, low-alloyed",
+                "location": "Europe without Switzerland and Austria",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel EW": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, electrowinning-electric arc furnace, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel BF/BOF top-gas": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, blast furnace-basic oxygen furnace, with top gas recycling, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel BF/BOF top-gas CCS": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, blast furnace-basic oxygen furnace, with top gas recycling, with carbon capture and storage, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel H2-DRI": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, hydrogen-based direct reduction iron-electric arc furnace, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel NG-DRI": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, natural gas-based direct reduction iron-electric arc furnace, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel NG-DRI CCS": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "steel production, natural gas-based direct reduction iron-electric arc furnace, with carbon capture and storage, low-alloyed",
+                "location": "RER",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "steel imports": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "market for steel, low-alloyed (without Europe)",
+                "location": "GLO",
+                "product": "steel, low-alloyed"
+            },
+            "use": "steel",
+            "type": "imports",
+            "subtype": null,
+            "carrier": null
+        },
+        "cement conventional": {
+            "demand": {
+                "amount": 161074000000.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "cement production, Portland, conventional clinker",
+                "location": "Europe without Switzerland",
+                "product": "cement, Portland, conventional clinker"
+            },
+            "use": "cement",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "cement dry feed rotary kiln, efficient": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "cement production, Portland, efficient clinker",
+                "location": "Europe without Switzerland",
+                "product": "cement, Portland, efficient clinker"
+            },
+            "use": "cement",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "cement dry feed rotary kiln, efficient, with on-site CCS": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "cement production, Portland, efficient clinker, with on-site CCS",
+                "location": "Europe without Switzerland",
+                "product": "cement, Portland, efficient clinker, with on-site CCS"
+            },
+            "use": "cement",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "cement dry feed rotary kiln, efficient, with oxyfuel CCS": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "cement production, Portland, efficient clinker, with oxyfuel CCS",
+                "location": "Europe without Switzerland",
+                "product": "cement, Portland, efficient clinker, with oxyfuel CCS"
+            },
+            "use": "cement",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "cement dry feed rotary kiln, efficient, with MEA CCS": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "cement production, Portland, efficient clinker, with MEA CCS",
+                "location": "Europe without Switzerland",
+                "product": "cement, Portland, efficient clinker, with MEA CCS"
+            },
+            "use": "cement",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "cement imports": {
+            "demand": {
+                "amount": 0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "cement production, Portland",
+                "location": "RoW",
+                "product": "cement, Portland"
+            },
+            "use": "cement",
+            "type": "imports",
+            "subtype": null,
+            "carrier": null
+        },
+        "methanol hydrogen": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "methanol distillation, hydrogen from electrolysis, CO2 from DAC",
+                "location": "RER",
+                "product": "methanol, purified"
+            },
+            "use": "methanol",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "methanol biomass": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "methanol production, from synthetic gas",
+                "location": "CH",
+                "product": "methanol, from biomass"
+            },
+            "use": "methanol",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "methanol natural gas": {
+            "demand": {
+                "amount": 2000000000.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "methanol production",
+                "location": "RER",
+                "product": "methanol"
+            },
+            "use": "methanol",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "methanol imports": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "methanol production",
+                "location": "GLO",
+                "product": "methanol"
+            },
+            "use": "methanol",
+            "type": "imports",
+            "subtype": null,
+            "carrier": null
+        },
+        "ammonia hydrogen": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "ammonia production, hydrogen from electrolysis",
+                "location": "RER",
+                "product": "ammonia, anhydrous, liquid"
+            },
+            "use": "ammonia",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "ammonia methane": {
+            "demand": {
+                "amount": 12414400000.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "ammonia production, steam reforming, liquid",
+                "location": "RER w/o RU",
+                "product": "ammonia, anhydrous, liquid"
+            },
+            "use": "ammonia",
+            "type": "domestic",
+            "subtype": null,
+            "carrier": null
+        },
+        "ammonia imports": {
+            "demand": {
+                "amount": 0.0,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "market for ammonia, anhydrous, liquid",
+                "location": "RoW",
+                "product": "ammonia, anhydrous, liquid"
+            },
+            "use": "ammonia",
+            "type": "imports",
+            "subtype": null,
+            "carrier": null
+        },
+        "others electricity": {
+            "demand": {
+                "amount": 7.65E+11,
+                "unit": "kilowatt hour"
+            },
+            "lci": {
+                "name": "market group for electricity, medium voltage",
+                "location": "RER",
+                "product": "electricity, medium voltage"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "electricity"
+        },
+        "others methane non-energy": {
+            "demand": {
+                "amount": 2.37E+09,
+                "unit": "cubic meter"
+            },
+            "lci": {
+                "name": "market group for natural gas, high pressure",
+                "location": "Europe without Switzerland",
+                "product": "natural gas, high pressure"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "methane"
+        },
+        "others oil non-energy": {
+            "demand": {
+                "amount": 5.89E+10,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "market for petroleum",
+                "location": "Europe without Switzerland",
+                "product": "petroleum"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "oil"
+        },
+        "others methane energy": {
+            "demand": {
+                "amount": 6.49E+10,
+                "unit": "cubic meter"
+            },
+            "lci": {
+                "name": "market group for natural gas, high pressure",
+                "location": "Europe without Switzerland",
+                "product": "natural gas, high pressure"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "methane"
+        },
+        "others oil energy": {
+            "demand": {
+                "amount": 2.13E+10,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "market for heavy fuel oil",
+                "location": "Europe without Switzerland",
+                "product": "heavy fuel oil"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "oil"
+        },
+        "others coal energy": {
+            "demand": {
+                "amount": 1.08E+10,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "market for coal, for energy uses (new)",
+                "location": "Europe, without Russia and Turkey",
+                "product": "coal (new)"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "coal"
+        },
+        "others biomass energy": {
+            "demand": {
+                "amount": 4.96E+10,
+                "unit": "kilogram"
+            },
+            "lci": {
+                "name": "market for biomass, used as fuel (new)",
+                "location": "Europe without Switzerland",
+                "product": "biomass, used as fuel (new)"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "biomass"
+        },
+        "others heat district": {
+            "demand": {
+                "amount": 4.10E+11,
+                "unit": "megajoule"
+            },
+            "lci": {
+                "name": "market for heat, district or industrial (new)",
+                "location": "Europe without Switzerland",
+                "product": "heat, district or industrial (new)"
+            },
+            "use": "others",
+            "type": "production",
+            "subtype": null,
+            "carrier": "heat"
+        }
+    }
+}
