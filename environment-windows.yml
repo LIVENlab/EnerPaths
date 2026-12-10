@@ -392,4 +392,3 @@ dependencies:
   - zstd=1.5.7
   - pip:
       - pyarrow==24.0.0
-prefix: C:\Users\mique\anaconda3\envs\stable_env
