@@ -66,17 +66,9 @@ The plotting notebooks reproduce every figure presented in the manuscript togeth
 
 ---
 
-# Reproducing the manuscript
+# Reproducing the manuscript (data availability)
 
-The folder
-
-```text
-results/
-```
-
-contains the datasets used to generate all figures reported in the manuscript.
-
-Consequently, users wishing only to reproduce the published figures can execute the plotting notebooks directly without rerunning the computationally intensive scenario generation and LCA calculations.
+The detailed calculation results are not included in this repository due to licensing restrictions associated with the ecoinvent database. These results may be made available upon request, subject to the applicable licensing terms. Users with access to the required databases can reproduce the results using the modelling workflow provided in this repository.
 
 ---
 
