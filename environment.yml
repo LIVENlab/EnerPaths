@@ -7,4 +7,3 @@ dependencies:
   - jupyterlab
   - premise-bw25=2026.01.07
   - matplotlib
-prefix: C:\Users\mique\anaconda3\envs\stable_env
