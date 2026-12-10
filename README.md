@@ -1,6 +1,6 @@
 # EnerPaths
 
-*A reproducible framework for analysing the environmental feasibility and energy-system viability of European energy transition pathways.*
+*An open-source reproducible framework for analysing the environmental feasibility and energy-system viability of European energy transition pathways.*
 
 ---
 
@@ -123,3 +123,12 @@ If you use this repository in academic work, please cite the associated publicat
 
 > *Title to be added after publication.*
 
+---
+
+# Licence and third-party data
+
+EnerPaths is distributed under the MIT Licence.
+
+The software relies on third-party life cycle inventory databases, including ecoinvent, which are subject to their own licensing terms. The EnerPaths licence does not extend to these databases. Users wishing to reproduce the complete modelling workflow must obtain access to the required databases independently.
+
+---
